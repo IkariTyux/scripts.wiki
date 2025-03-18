@@ -1,6 +1,6 @@
 # Welcome to my scripts wiki!
 
-Here is the documentation on all mys scripts :
+Here is the documentation for all my scripts :
 - [KVM](KVM)
 - [Minecraft](Minecraft)
 - [SSL](SSL)
